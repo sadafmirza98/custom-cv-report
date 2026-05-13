@@ -3,9 +3,7 @@ import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import dynamic from 'next/dynamic'
 
-// ssr:false + pointing at the thin re-export wrapper keeps ALL of
-// @react-three/fiber (and its zustand/localStorage dependency) out of
-// the server module graph, silencing the SSR localStorage error.
+// ssr:false keeps Three.js out of the server module graph entirely.
 const CityGrid = dynamic(() => import('./three/CityGridClient'), {
   ssr: false,
   loading: () => null,

@@ -20,6 +20,7 @@ if (typeof globalThis.localStorage === 'object') {
 }
 
 const nextConfig = {
+  output: 'export',
   reactStrictMode: true,
   transpilePackages: ['three'],
 }
